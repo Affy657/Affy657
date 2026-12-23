@@ -1,6 +1,6 @@
 ### Adrien Morand
 
-Développeur backend .NET / C# à Bordeaux, en recherche d'un CDI.
+Développeur backend .NET / C# à Bordeaux, en recherche d'un CDI. Mes projets sont sur [adrien-morand.dev](https://adrien-morand.dev).
 
 **[Movie Picker](https://www.movie-picker.fr/decouvrir)** : choisir un film à plusieurs. Un service en production depuis 2026, que je conçois, développe et exploite seul : API ASP.NET Core sur .NET 10 en architecture hexagonale, MongoDB, front React et TypeScript, Google Cloud décrit en Terraform, CI/CD aux portes bloquantes.
 
